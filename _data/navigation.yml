@@ -1,0 +1,21 @@
+main:
+  - title: Home
+    url: /
+  - title: About
+    url: /about/
+  - title: Contact
+    url: /contact/
+
+footer:
+  - title: Privacy Policy
+    url: /privacy/
+  - title: Terms
+    url: /terms/
+
+socials:
+  - name: TikTok
+    url: https://tiktok.com/@shayzcozycorner
+  - name: Twitch
+    url: https://twitch.tv/shayzcozycorner
+  - name: Youtube
+    url: https://youtube.com/shayzcozycorner

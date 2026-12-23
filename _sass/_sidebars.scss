@@ -1,0 +1,74 @@
+// Rainbow Theme Colors
+$ring-red: #ef4444;
+$ring-yellow: #facc15;
+$ring-blue: #3b82f6;
+$sidebar-width: 320px;
+
+// Decorative Background Sidebars
+.bg-sidebar {
+  position: fixed;
+  top: 0;
+  bottom: 0;
+  width: $sidebar-width;
+  z-index: 0;
+  pointer-events: none;
+
+  &--left {
+    left: 0;
+    display: flex;
+    align-items: flex-end; // Pins rings to bottom-left corner
+  }
+
+  &--right {
+    right: 0;
+    display: flex;
+    align-items: stretch; // Stretches container full viewport height
+    justify-content: flex-end;
+  }
+
+  // Bottom-left concentric rings
+  .bg-rings-svg {
+    width: 100%;
+    height: auto;
+    display: block;
+
+    .ring-red {
+      stroke: $ring-red;
+    }
+
+    .ring-yellow {
+      stroke: $ring-yellow;
+    }
+
+    .ring-blue {
+      stroke: $ring-blue;
+    }
+  }
+
+  // Right-side full-height S-waves
+  .bg-waves-svg {
+    width: 100%;
+    height: 100%;
+    display: block;
+
+    .wave-red {
+      stroke: $ring-red;
+    }
+
+    .wave-yellow {
+      stroke: $ring-yellow;
+    }
+
+    .wave-blue {
+      stroke: $ring-blue;
+    }
+  }
+
+  @media (max-width: 1280px) {
+    opacity: 0.25;
+  }
+
+  @media (max-width: 900px) {
+    display: none;
+  }
+}

@@ -3,13 +3,77 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>{{ page.title | default: site.title }}</title>
+  <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
 <body>
-  <main>
-    {{ content }}
-  </main>
+
+  <!-- Main Semantic Page Wrapper (First in DOM for crawlers & accessibility) -->
+  <div class="site-wrapper">
+
+    <!-- Header: Logo + Menu -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="{{ '/' | relative_url }}" class="site-logo">
+          {{ site.title | default: "My Site" }}
+        </a>
+
+        <nav class="site-nav" aria-label="Main Navigation">
+          <ul>
+            {% for item in site.data.navigation.main %}
+              <li>
+                <a href="{{ item.url | relative_url }}" {% if page.url == item.url %}aria-current="page"{% endif %}>
+                  {{ item.title }}
+                </a>
+              </li>
+            {% endfor %}
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <!-- Main Editable Markdown / Page Content -->
+    <main class="site-main">
+      <div class="container">
+        {{ content }}
+      </div>
+    </main>
+
+    <!-- Footer: Socials + General Links -->
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <ul class="footer-links">
+          {% for item in site.data.navigation.footer %}
+            <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
+          {% endfor %}
+        </ul>
+
+        <ul class="social-links">
+          {% for social in site.data.navigation.socials %}
+            <li>
+              <a href="{{ social.url }}" target="_blank" rel="noopener noreferrer">
+                {{ social.name }}
+              </a>
+            </li>
+          {% endfor %}
+        </ul>
+
+        <p class="copyright">&copy; {{ 'now' | date: "%Y" }} {{ site.title }}. All rights reserved.</p>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Decorative Background Sidebars (Placed after main content in DOM) -->
+  <div class="bg-sidebar bg-sidebar--left" aria-hidden="true">
+    {% include bg-rings-left.svg %}
+  </div>
+
+  <div class="bg-sidebar bg-sidebar--right" aria-hidden="true">
+    {% include bg-waves-right.svg %}
+  </div>
+
   <script src="{{ '/assets/js/main.js' | relative_url }}"></script>
 </body>
 </html>
