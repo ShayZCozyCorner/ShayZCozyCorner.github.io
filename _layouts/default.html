@@ -17,8 +17,8 @@
       <div class="container header-inner">
 	<!-- Heartroller Icon -->
         <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
-          <img src="{{ '/assets/images/heartroller.png' | relative_url }}" alt="">
-        </button>
+          {% include heartroller.svg %}
+	</button>
 
         <a href="{{ '/' | relative_url }}" class="site-logo" aria-label="{{ site.title | default: 'Home' }}">
           <img src="{{ '/assets/images/shay-logo.png' | relative_url }}" alt="{{ site.title | default: 'Site Logo' }}">
