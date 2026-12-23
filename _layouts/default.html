@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>{% if page.title %}{{ page.title }} | {% endif %}{{ site.title }}</title>
+  <link rel="icon" type="image/svg+xml" href="{{ '/assets/images/favicon.svg' | relative_url }}">
+  <link rel="icon" type="image/png" sizes="32x32" href="{{ '/assets/images/favicon.png' | relative_url }}">
+  <link rel="apple-touch-icon" sizes="180x180" href="{{ '/assets/images/apple-touch-icon.png' | relative_url }}">
   <meta name="description" content="{{ page.description | default: site.description }}">
   <link rel="stylesheet" href="{{ '/assets/css/style.css' | relative_url }}">
 </head>
@@ -12,6 +15,7 @@
   <div class="site-wrapper">
     <header class="site-header">
       <div class="container header-inner">
+	<!-- Heartroller Icon -->
         <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
           <img src="{{ '/assets/images/heartroller.png' | relative_url }}" alt="">
         </button>
@@ -20,7 +24,7 @@
           <img src="{{ '/assets/images/shay-logo.png' | relative_url }}" alt="{{ site.title | default: 'Site Logo' }}">
         </a>
 
-        <!-- Navigation Menu (Hidden/toggled later via JS or styled as needed) -->
+	<!-- Nav Menu -->
         <nav id="main-nav" class="site-nav" aria-label="Main Navigation">
           <ul>
             {% for item in site.data.navigation.main %}

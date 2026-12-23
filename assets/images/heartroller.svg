@@ -1,0 +1,33 @@
+<svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Clips the red bottom section cleanly inside the heart outline -->
+    <clipPath id="heart-clip">
+      <path d="M 50 16 C 35 2, 8 10, 8 36 C 8 64, 50 92, 50 92 C 50 92, 92 64, 92 36 C 92 10, 65 2, 50 16 Z" />
+    </clipPath>
+  </defs>
+
+  <!-- Main Blue Heart Body -->
+  <path d="M 50 16 C 35 2, 8 10, 8 36 C 8 64, 50 92, 50 92 C 50 92, 92 64, 92 36 C 92 10, 65 2, 50 16 Z"
+        fill="#196eb8" stroke="#282220" stroke-width="5.5" stroke-linejoin="round" />
+
+  <!-- Bottom Red Grip Section + Dark Divider Line -->
+  <g clip-path="url(#heart-clip)">
+    <path d="M 20 82 L 32 54 L 68 54 L 80 82 L 50 95 Z"
+          fill="#eb1c24" stroke="#282220" stroke-width="5.5" stroke-linejoin="round" />
+  </g>
+
+  <!-- Re-stroke Outer Heart Border for Crisp Edges -->
+  <path d="M 50 16 C 35 2, 8 10, 8 36 C 8 64, 50 92, 50 92 C 50 92, 92 64, 92 36 C 92 10, 65 2, 50 16 Z"
+        fill="none" stroke="#282220" stroke-width="5.5" stroke-linejoin="round" />
+
+  <!-- Left D-Pad (Yellow) -->
+  <path d="M 28 29 H 33 V 35 H 39 V 40 H 33 V 46 H 28 V 40 H 22 V 35 H 28 Z"
+        fill="#f9c835" stroke="#f9c835" stroke-width="1.5" stroke-linejoin="round" />
+
+  <!-- Right Action Buttons (Yellow Diamond) -->
+  <circle cx="71" cy="29" r="3.8" fill="#f9c835" />
+  <circle cx="79" cy="37" r="3.8" fill="#f9c835" />
+  <circle cx="63" cy="37" r="3.8" fill="#f9c835" />
+  <circle cx="71" cy="45" r="3.8" fill="#f9c835" />
+</svg>
+
