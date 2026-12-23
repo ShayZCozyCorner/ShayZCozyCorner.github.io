@@ -1,6 +1,6 @@
-<svg class="bg-rings-svg" viewBox="0 0 300 300" xmlns="http://w3.org" focusable="false">
-  <circle class="ring-blue" cx="0" cy="300" r="260" fill="none" stroke-width="32" />
-  <circle class="ring-yellow" cx="0" cy="300" r="200" fill="none" stroke-width="32" />
-  <circle class="ring-red" cx="0" cy="300" r="140" fill="none" stroke-width="32" />
+<svg class="bg-rings-svg" viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg" focusable="false">
+  <circle class="ring-blue" cx="0" cy="300" r="260" fill="none" stroke-width="48" />
+  <circle class="ring-yellow" cx="0" cy="300" r="200" fill="none" stroke-width="48" />
+  <circle class="ring-red" cx="0" cy="300" r="140" fill="none" stroke-width="48" />
 </svg>
 

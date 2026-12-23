@@ -9,17 +9,19 @@
 </head>
 <body>
 
-  <!-- Main Semantic Page Wrapper (First in DOM for crawlers & accessibility) -->
   <div class="site-wrapper">
-
-    <!-- Header: Logo + Menu -->
     <header class="site-header">
       <div class="container header-inner">
-        <a href="{{ '/' | relative_url }}" class="site-logo">
-          {{ site.title | default: "My Site" }}
+        <button type="button" class="menu-toggle" aria-label="Open menu" aria-expanded="false" aria-controls="main-nav">
+          <img src="{{ '/assets/images/heartroller.png' | relative_url }}" alt="">
+        </button>
+
+        <a href="{{ '/' | relative_url }}" class="site-logo" aria-label="{{ site.title | default: 'Home' }}">
+          <img src="{{ '/assets/images/shay-logo.png' | relative_url }}" alt="{{ site.title | default: 'Site Logo' }}">
         </a>
 
-        <nav class="site-nav" aria-label="Main Navigation">
+        <!-- Navigation Menu (Hidden/toggled later via JS or styled as needed) -->
+        <nav id="main-nav" class="site-nav" aria-label="Main Navigation">
           <ul>
             {% for item in site.data.navigation.main %}
               <li>

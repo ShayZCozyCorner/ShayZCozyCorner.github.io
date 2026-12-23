@@ -3,6 +3,8 @@ main:
     url: /
   - title: About
     url: /about/
+  - title: Press Kit
+    url: /press-kit/
   - title: Contact
     url: /contact/
 

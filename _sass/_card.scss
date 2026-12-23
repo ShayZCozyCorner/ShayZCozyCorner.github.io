@@ -1,0 +1,13 @@
+// Content Well
+.site-main {
+  flex: 1;
+  padding: 2.5rem 1.5rem;
+
+  .container {
+    background-color: $card-bg;
+    border: 1px solid $border-color;
+    border-radius: 12px;
+    padding: 2.5rem 2rem;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.04);
+  }
+}
