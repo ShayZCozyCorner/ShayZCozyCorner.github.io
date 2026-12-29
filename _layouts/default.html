@@ -49,11 +49,6 @@
     <!-- Footer: Socials + General Links -->
     <footer class="site-footer">
       <div class="container footer-inner">
-        <ul class="footer-links">
-          {% for item in site.data.navigation.footer %}
-            <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
-          {% endfor %}
-        </ul>
 
         <ul class="social-links">
           {% for social in site.data.navigation.socials %}
@@ -62,6 +57,12 @@
                 {{ social.name }}
               </a>
             </li>
+          {% endfor %}
+        </ul>
+        
+	<ul class="legal-links">
+          {% for item in site.data.navigation.footer %}
+            <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
           {% endfor %}
         </ul>
 
@@ -73,6 +74,12 @@
 
   <!-- Decorative Background Sidebars (Placed after main content in DOM) -->
   <div class="bg-sidebar bg-sidebar--left" aria-hidden="true">
+    {% include star.html class="star-yellow" size="50" rotate="-18" bottom="3vh" left="10vw" %}
+    {% include star.html class="star-blue" size="30" rotate="-30" bottom="9vh" left="16vw" %}
+    {% include star.html class="star-red" size="50" rotate="-60" bottom="6vh" left="21vw" %}
+    {% include star.html class="star-yellow" size="50" rotate="-18" bottom="12vh" left="23vw" %}
+    {% include star.html class="star-blue" size="30" rotate="-30" bottom="19vh" left="11vw" %}
+    {% include star.html class="star-red" size="70" rotate="-45" bottom="22vh" left="14vw" %}
     {% include bg-rings-left.svg %}
   </div>
 

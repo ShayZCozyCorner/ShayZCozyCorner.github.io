@@ -39,23 +39,8 @@ body {
   padding: 0 1.5rem;
 }
 
-// Footer
-.site-footer {
-  padding: 2rem 0;
-  border-top: 1px solid $border-color;
-  font-size: 0.9rem;
-  color: $muted-color;
-
-  .footer-inner {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 1rem;
-    text-align: center;
-  }
-}
-
 // Partials
 @import 'header';
 @import 'card';
+@import 'footer';
 @import 'sidebars';
