@@ -14,6 +14,7 @@
 
   &--right {
     right: 0;
+    width: 50vw;
     display: flex;
     align-items: stretch; // Stretches container full viewport height
     justify-content: flex-end;
@@ -55,6 +56,17 @@
     .wave-blue {
       stroke: $shay-blue;
     }
+  }
+
+  // Stars
+  .star-red {
+    fill: $shay-red;
+  }
+  .star-yellow {
+    fill: $shay-yellow;
+  }
+  .star-blue {
+    fill: $shay-blue;
   }
 
 }

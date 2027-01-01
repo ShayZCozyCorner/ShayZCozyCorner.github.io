@@ -1,0 +1,33 @@
+{% assign star_class = include.class | default: "star-red" %}
+{% assign star_stroke_width = include.stroke_width | default: "4.5" %}
+{% assign star_size = include.size | default: "80" %}
+
+{% capture star_style %}
+  {%- if include.top or include.bottom or include.left or include.right -%}
+    position: absolute; pointer-events: none; z-index: 2;
+  {%- endif -%}
+  {%- if include.top %} top: {{ include.top }};{% endif -%}
+  {%- if include.bottom %} bottom: {{ include.bottom }};{% endif -%}
+  {%- if include.left %} left: {{ include.left }};{% endif -%}
+  {%- if include.right %} right: {{ include.right }};{% endif -%}
+  {%- if include.rotate %} transform: rotate({{ include.rotate }}deg);{% endif -%}
+{% endcapture %}
+{% assign star_style = star_style | strip %}
+
+<svg viewBox="0 0 100 100"
+     width="{{ star_size }}"
+     height="{{ star_size }}"
+     class="{{ star_class }}"
+     {% if star_style != "" %}style="{{ star_style }}"{% endif %}
+     aria-hidden="true"
+     xmlns="http://w3.org">
+  <path d="M 50 10
+           Q 58 42, 90 50
+           Q 58 58, 50 90
+           Q 42 58, 10 50
+           Q 42 42, 50 10 Z"
+        stroke="#000"
+        stroke-width="{{ star_stroke_width }}"
+        stroke-linejoin="miter"
+        stroke-miterlimit="10" />
+</svg>
